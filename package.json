@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/wildduck_client",
-  "version": "2.3.125",
+  "version": "2.3.126",
   "description": "React and React Native compatible client library for WildDuck email API with TypeScript support",
   "type": "module",
   "main": "dist/index.js",
@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9",
-    "@sudobility/configs": "^0.0.91",
+    "@sudobility/configs": ">=0.0.91",
     "@sudobility/di": "^1.5.92",
     "@sudobility/mail_box_types": "^1.0.41",
     "@sudobility/types": "^1.11.3",

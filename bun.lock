@@ -6,7 +6,7 @@
       "name": "@sudobility/wildduck_client",
       "devDependencies": {
         "@eslint/js": "^9",
-        "@sudobility/configs": "^0.0.91",
+        "@sudobility/configs": ">=0.0.91",
         "@sudobility/di": "^1.5.92",
         "@sudobility/mail_box_types": "^1.0.41",
         "@sudobility/types": "^1.11.3",
